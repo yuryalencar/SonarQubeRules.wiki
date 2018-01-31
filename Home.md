@@ -1,4 +1,4 @@
-# SonarQubeRules
+# Projeto SonarQubeRules
 ***
 
 ## Objetivo do projeto
