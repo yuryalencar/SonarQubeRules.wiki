@@ -1,1 +1,4 @@
-Yury Alencar Lima 
+Universidade Federal do Pampa (UNIPAMPA) - Campus Alegrete
+Desenvolvedor: Yury Alencar
+Grupo de Pesquisa: LESSE
+Envolvidos na criação do projeto: Elder Rodrigues, Maicon Bernardino, Marcelo Laser, Yury Alencar
